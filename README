@@ -1,0 +1,25 @@
+Face Stream Enhance
+About The Project
+
+This project implements a real-time face refinement application using a camera feed. It leverages deep learning models to detect faces and enhance their quality, providing a smoother and more detailed appearance in live video streams. The architecture is designed for efficient background processing, ensuring a responsive user experience.
+
+Technologies Used
+-Python
+-matplotlib
+-Pytorch
+-OpenCV
+-GFPGAN
+
+How to Run?
+Install dependencies:
+pip install opencv-python mediapipe gfpgan numpy torch torchvision
+download the GFPGANv1.4.pth file and place it in the project folder before running the program.
+
+Run the code:
+python main.py
+
+Controls
+Q: Quit the application.
+S: Save the current processed frame to the saved_images directory.
+
+Created by Matthew
